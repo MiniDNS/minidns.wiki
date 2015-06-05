@@ -4,6 +4,8 @@ All source files have to start with the following header:
 
 ```java
 /*
+ * Copyright 2015 the original author or authors
+ *
  * This software is licensed under the Apache License, Version 2.0,
  * the GNU Lesser General Public License version 2 or later ("LGPL")
  * and the WTFPL.
@@ -13,10 +15,11 @@ All source files have to start with the following header:
  */
 ```
 
-Authors are encouraged to add a "Copyrighted <year> <author>" as a first line:
+Authors are encouraged to add a "Copyright <year> <author>" as a first line:
 
 ```java
-/* Copyrighted YYYY YourName
+/* 
+ * Copyright YYYY <YourName>
  *
  * This software is licensed under the Apache License, Version 2.0,
  * the GNU Lesser General Public License version 2 or later ("LGPL")
