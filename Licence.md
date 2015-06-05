@@ -11,7 +11,7 @@ All source files have to start with the following header:
  * and the WTFPL.
  * You may choose either license to govern your use of this software only
  * upon the condition that you accept all of the terms of either
- * the Apache License 2.0, the LGPL 2+ or the WTFPL.
+ * the Apache License 2.0, the LGPL 2.1+ or the WTFPL.
  */
 ```
 
@@ -26,6 +26,6 @@ Authors are encouraged to add a "Copyright <year> <author>" as a first line:
  * and the WTFPL.
  * You may choose either license to govern your use of this software only
  * upon the condition that you accept all of the terms of either
- * the Apache License 2.0, the LGPL 2+ or the WTFPL.
+ * the Apache License 2.0, the LGPL 2.1+ or the WTFPL.
  */
 ```
