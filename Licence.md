@@ -12,3 +12,17 @@ All source files have to start with the following header:
  * the Apache License 2.0, the LGPL 2+ or the WTFPL.
  */
 ```
+
+Authors are encouraged to add a "Copyrighted <year> <author>" as a first line:
+
+```java
+/* Copyrighted YYYY YourName
+ *
+ * This software is licensed under the Apache License, Version 2.0,
+ * the GNU Lesser General Public License version 2 or later ("LGPL")
+ * and the WTFPL.
+ * You may choose either license to govern your use of this software only
+ * upon the condition that you accept all of the terms of either
+ * the Apache License 2.0, the LGPL 2+ or the WTFPL.
+ */
+```
