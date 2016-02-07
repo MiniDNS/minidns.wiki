@@ -14,7 +14,7 @@ Format
 List
 ----
 
+- [ ] [Add option to enable or disable algorithms](https://github.com/rtreffer/minidns/pull/23/files#r42950854)
 - [ ] [Incomplete docblock](https://github.com/rtreffer/minidns/pull/23/files#diff-7988fd65a8676827d6a6a8ddc159d808R611)
-- [ ] [Should be enum](https://github.com/rtreffer/minidns/pull/23/files#diff-5257adce96e741ebaaaa9a98e007748eR57)
-- [ ] [Should use unmodifyable map instead](https://github.com/rtreffer/minidns/pull/23/files#diff-74ade39c80f6320ab9d2e4bbc42a9691R47)
-- [ ] [Note regarding algorithm map](https://github.com/rtreffer/minidns/pull/23/files#r42950854)
+- [x] [Should be enum](https://github.com/rtreffer/minidns/pull/23/files#diff-5257adce96e741ebaaaa9a98e007748eR57): [e83c5d9f4b758d487c9be92483ba1d532c0fd06a](https://github.com/rtreffer/minidns/commit/e83c5d9f4b758d487c9be92483ba1d532c0fd06a)
+- [x] [Should use unmodifyable map instead](https://github.com/rtreffer/minidns/pull/23/files#diff-74ade39c80f6320ab9d2e4bbc42a9691R47): [e83c5d9f4b758d487c9be92483ba1d532c0fd06a](https://github.com/rtreffer/minidns/commit/e83c5d9f4b758d487c9be92483ba1d532c0fd06a)
