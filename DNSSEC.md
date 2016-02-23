@@ -3,8 +3,7 @@ TODO List
 
 Initial PR diff with comments: https://github.com/rtreffer/minidns/pull/23/files#diff-74ade39c80f6320ab9d2e4bbc42a9691R47
 
-Format
-------
+**Format**
 
 - [ ] [Unowned TODO list item](https://github.com/rtreffer/minidns/pull/23/files#diff-3f9573cedd3cc775d810abaa102936baR319)
 - [ ] [TODO list item](https://github.com/rtreffer/minidns/pull/23/files#diff-3f9573cedd3cc775d810abaa102936baR319) (Owner)
