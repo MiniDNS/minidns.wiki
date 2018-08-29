@@ -8,6 +8,9 @@
 - [RFC 8145: Signaling Trust Anchor Knowledge in DNS Security Extensions (DNSSEC)](https://tools.ietf.org/html/rfc8145)
 - [RFC 8324:  DNS Privacy, Authorization, Special Uses, Encoding, Characters, Matching, and Root Structure: Time for Another Look?](https://tools.ietf.org/html/rfc8324)
 
+## I-Ds
+
+- [draft-spacek-edns-camel-diet: Minimal EDNS compliance requirements](https://datatracker.ietf.org/doc/draft-spacek-edns-camel-diet/)
 
 ## Other Resources
 
