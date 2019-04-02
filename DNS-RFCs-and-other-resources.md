@@ -17,5 +17,6 @@
 
 ## Other Resources
 
+- [Hello DNS](https://powerdns.org/hello-dns/)
 - https://www.icann.org/en/system/files/files/rfc-8145-trust-anchor-signaling-ksk-rollover-11oct17-en.pdf
 - DNS Complexity by Paul Vixie, https://queue.acm.org/detail.cfm?id=1242499
