@@ -21,3 +21,4 @@
 - https://www.icann.org/en/system/files/files/rfc-8145-trust-anchor-signaling-ksk-rollover-11oct17-en.pdf
 - DNS Complexity by Paul Vixie, https://queue.acm.org/detail.cfm?id=1242499
 - [Black lies](https://blog.cloudflare.com/black-lies/)
+- [DNSSEC done right](https://blog.cloudflare.com/dnssec-done-right/)
